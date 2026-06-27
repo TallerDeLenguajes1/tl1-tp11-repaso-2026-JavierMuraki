@@ -1,0 +1,17 @@
+namespace Productos;
+
+public class Producto {
+    public int Id { get; set; }
+    public string? Nombre { get; set; }
+    public double Precio { get; set; }
+    public int Stock { get; set; }
+    public string? Categoria { get; set; }
+    public double ValorTotalStock { get; set; }
+    public bool NecesitaRepo { get; set; }
+}
+
+public class ProductoSimplificado {
+    public string? Nombre { get; set; }
+    public double ValorTotalStock { get; set; }
+    public bool NecesitaRepo { get; set; }
+}
